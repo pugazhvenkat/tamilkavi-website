@@ -367,7 +367,7 @@ function initAccountDeletionForm() {
         `Dear Tamil Kavi Support Team,\n\nI am requesting permanent deletion of my account and personal data from Tamil Kavi (com.kavithaigalvp.app).\n\nAccount Details:\n- Registered Email: ${email}\n- Firebase UID (Optional): ${uid || 'N/A'}\n- Reason / Notes: ${reason || 'User requested deletion'}\n\nI confirm that I understand this will permanently delete my published poems, favorites, profile data, and cloud records.\n\nThank you,\nAccount Owner`
       );
 
-      const mailtoUrl = `mailto:pugazh.developer@gmail.com?subject=${subject}&body=${body}`;
+      const mailtoUrl = `mailto:pugazh24.official@gmail.com?subject=${subject}&body=${body}`;
 
       if (statusMsg) {
         const isEn = (getCurrentLang() === 'en');

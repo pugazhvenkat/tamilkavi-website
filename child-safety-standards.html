@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="ta" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>குழந்தைகள் பாதுகாப்புத் தரநிலைகள் (Child Safety Standards Policy) - தமிழ் கவி (Tamil Kavi)</title>
+  <meta name="description"
+    content="Official Child Safety Standards Policy for Tamil Kavi (தமிழ் கவி), establishing zero tolerance for Child Sexual Abuse and Exploitation (CSAE) and CSAM, reporting guidance, enforcement principles, and the Designated Child Safety Point of Contact.">
+  <meta name="author" content="Pugazh Venkat">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pugazhvenkat.github.io/tamilkavi-website/child-safety-standards.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Child Safety Standards Policy - Tamil Kavi (தமிழ் கவி)">
+  <meta property="og:description"
+    content="Zero-tolerance policy against CSAE and CSAM, child-safety reporting instructions, enforcement principles, and Designated Child Safety Point of Contact for Tamil Kavi.">
+  <meta property="og:image" content="https://pugazhvenkat.github.io/tamilkavi-website/assets/images/banner.jpg">
+  <meta property="og:url" content="https://pugazhvenkat.github.io/tamilkavi-website/child-safety-standards.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="./assets/images/app_logo.jpg">
+  <link rel="apple-touch-icon" href="./assets/images/app_logo.jpg">
+
+  <!-- Instant FOUC Prevention Script -->
+  <script>
+    (function () {
+      var savedLang = localStorage.getItem('tamilkavi_lang') || 'ta';
+      document.documentElement.setAttribute('lang', savedLang);
+      var savedTheme = localStorage.getItem('tamilkavi_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <!-- FontAwesome & Shared Site Styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Page-Scoped Styles for Child Safety Standards -->
+  <style>
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 200;
+      background: var(--gold-primary);
+      color: #140b06;
+      padding: 10px 18px;
+      font-weight: 700;
+      border-radius: 0 0 8px 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .safety-page-title {
+      font-family: var(--font-kavivanar);
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      color: var(--text-main);
+      line-height: 1.25;
+      margin-top: 8px;
+    }
+
+    html[lang="en"] .safety-page-title {
+      font-family: var(--font-royal);
+      letter-spacing: 0.02em;
+    }
+
+    .safety-hero-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .shield-emblem {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 2px solid var(--border-gold-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-size: 2rem;
+      flex-shrink: 0;
+      box-shadow: var(--gold-glow);
+    }
+
+    [data-theme="light"] .shield-emblem {
+      color: #8b4d24;
+      background: rgba(212, 175, 55, 0.18);
+      box-shadow: 0 6px 18px rgba(139, 77, 36, 0.15);
+    }
+
+    .safety-quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .zero-tolerance-banner {
+      background: rgba(139, 30, 19, 0.18);
+      border: 2px solid #c94a38;
+      border-left-width: 6px;
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 22px 0;
+    }
+
+    [data-theme="light"] .zero-tolerance-banner {
+      background: #fdf0ee;
+      border-color: #a12617;
+    }
+
+    .zero-tolerance-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-royal);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #ff9c8f;
+      margin-bottom: 8px;
+    }
+
+    [data-theme="light"] .zero-tolerance-label {
+      color: #8b1e13;
+    }
+
+    .zero-tolerance-banner p {
+      font-size: 1.02rem;
+      font-weight: 600;
+      line-height: 1.7;
+      color: var(--text-main);
+      margin-bottom: 0;
+    }
+
+    .highlight-card {
+      background: rgba(212, 175, 55, 0.08);
+      border: 1.5px solid var(--border-gold-strong);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 20px 0;
+    }
+
+    [data-theme="light"] .highlight-card {
+      background: #fbf4e6;
+      border-color: #b8860b;
+    }
+
+    .highlight-card h3 {
+      font-family: var(--font-royal);
+      font-size: 1.15rem;
+      color: var(--text-gold);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .email-pill-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold-gradient);
+      color: #1a0c04 !important;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: 1px solid var(--gold-light);
+      box-shadow: 0 4px 12px rgba(212, 175, 55, 0.28);
+      margin: 8px 0 12px;
+      word-break: break-all;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .email-pill-link:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(212, 175, 55, 0.45);
+      color: #1a0c04 !important;
+    }
+
+    .contact-details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+
+    .contact-detail-item {
+      background: rgba(12, 6, 3, 0.4);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    [data-theme="light"] .contact-detail-item {
+      background: #ffffff;
+      border-color: rgba(139, 77, 36, 0.25);
+    }
+
+    .contact-detail-label {
+      display: block;
+      font-size: 0.74rem;
+      font-family: var(--font-royal);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .contact-detail-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .status-table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+
+    .status-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-available {
+      background: rgba(46, 125, 50, 0.22);
+      color: #9be7a0;
+      border: 1px solid rgba(102, 187, 106, 0.5);
+    }
+
+    [data-theme="light"] .status-badge.status-available {
+      background: #e8f5e9;
+      color: #1b5e20;
+      border-color: #66bb6a;
+    }
+
+    .status-not-implemented {
+      background: rgba(184, 134, 11, 0.18);
+      color: #ffe082;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+    }
+
+    [data-theme="light"] .status-badge.status-not-implemented {
+      background: #fff8e1;
+      color: #7c4a03;
+      border-color: #d4af37;
+    }
+
+    .safety-warning-box {
+      background: rgba(139, 30, 19, 0.15);
+      border: 1px solid rgba(201, 74, 56, 0.65);
+      border-left: 5px solid #c94a38;
+      border-radius: 0 12px 12px 0;
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+
+    [data-theme="light"] .safety-warning-box {
+      background: #fdf0ee;
+      border-color: #b83b2a;
+    }
+
+    .safety-warning-box strong.warning-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #ffb0a6;
+      font-size: 0.96rem;
+      margin-bottom: 6px;
+    }
+
+    [data-theme="light"] .safety-warning-box strong.warning-title {
+      color: #8b1e13;
+    }
+
+    .safety-warning-box p {
+      margin-bottom: 0;
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .legal-content-card p,
+    .legal-content-card li {
+      max-width: 74ch;
+    }
+
+    .legal-content-card a:not(.btn-cta):not(.btn-secondary):not(.email-pill-link) {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .legal-content-card a:focus-visible,
+    .legal-nav-link:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--gold-light);
+      outline-offset: 2px;
+    }
+
+    [data-theme="light"] .legal-badge {
+      color: #6b3d0c;
+    }
+
+    [data-theme="light"] .notice-box h5 {
+      color: #7c4a03;
+    }
+
+    [data-theme="light"] .legal-section h2 {
+      color: #6b3d0c;
+    }
+
+    [data-theme="light"] .legal-table th {
+      color: #6b3d0c;
+    }
+
+    [data-theme="light"] .site-footer .footer-heading {
+      color: #6b3d0c;
+    }
+
+    [data-theme="light"] .site-footer .footer-quote {
+      color: #4a2812;
+    }
+
+    [data-theme="light"] .site-footer .brand-title {
+      color: #6b3d0c;
+      text-shadow: none;
+    }
+
+    .sidebar-meta {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sidebar-meta strong {
+      color: var(--text-gold);
+    }
+
+    .policy-dates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .safety-hero-row {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .shield-emblem {
+        width: 56px;
+        height: 56px;
+        font-size: 1.65rem;
+      }
+
+      .highlight-card,
+      .zero-tolerance-banner {
+        padding: 18px 16px;
+      }
+
+      .email-pill-link {
+        font-size: 0.88rem;
+        padding: 10px 14px;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .legal-sidebar,
+      .safety-quick-links,
+      .site-footer,
+      .skip-link {
+        display: none !important;
+      }
+
+      .legal-layout {
+        display: block;
+      }
+
+      .legal-content-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        background: #ffffff;
+        color: #000000;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">
+    <span class="lang-ta">முக்கிய உள்ளடக்கத்திற்குச் செல்லவும்</span>
+    <span class="lang-en">Skip to main content</span>
+  </a>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link">
+        <div class="brand-medallion">
+          <img src="./assets/images/app_logo.jpg" alt="Tamil Kavi Logo">
+        </div>
+        <div class="brand-meta">
+          <span class="brand-title">
+            <span class="lang-ta">தமிழ் கவி</span>
+            <span class="lang-en">Tamil Kavi</span>
+          </span>
+          <span class="brand-subtitle">
+            <span class="lang-ta">CHILD SAFETY PORTAL</span>
+            <span class="lang-en">CHILD SAFETY PORTAL</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav aria-label="Primary navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li>
+            <a href="./index.html" class="nav-link">
+              <span class="lang-ta">முகப்பு</span>
+              <span class="lang-en">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="./privacy-policy.html" class="nav-link">
+              <span class="lang-ta">தனியுரிமைக் கொள்கை</span>
+              <span class="lang-en">Privacy Policy</span>
+            </a>
+          </li>
+          <li>
+            <a href="./child-safety-standards.html" class="nav-link active" aria-current="page">
+              <span class="lang-ta">குழந்தைகள் பாதுகாப்பு</span>
+              <span class="lang-en">Child Safety</span>
+            </a>
+          </li>
+          <li>
+            <a href="./terms.html" class="nav-link">
+              <span class="lang-ta">விதிமுறைகள்</span>
+              <span class="lang-en">Terms</span>
+            </a>
+          </li>
+          <li>
+            <a href="./delete-account.html" class="nav-link">
+              <span class="lang-ta">கணக்கு நீக்கம்</span>
+              <span class="lang-en">Delete Account</span>
+            </a>
+          </li>
+          <li style="width: 100%;">
+            <a href="#reporting" class="btn-cta nav-mobile-cta">
+              <i class="fas fa-shield-heart" aria-hidden="true"></i>
+              <span class="lang-ta">பாதுகாப்புப் புகார்</span>
+              <span class="lang-en">Report a Concern</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Action Utilities -->
+      <div class="header-actions">
+        <button id="langToggle" class="lang-switch-btn" type="button" title="மொழி மாற்றம் / Switch Language"
+          aria-label="Switch Language">
+          <i class="fas fa-globe" aria-hidden="true"></i>
+          <span id="langBtnText">English</span>
+        </button>
+
+        <button id="themeToggle" class="theme-toggle-btn" type="button" title="இருள் / ஒளி முறைமை"
+          aria-label="Toggle dark or light theme">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+
+        <a href="#reporting" class="btn-cta">
+          <i class="fas fa-shield-heart" aria-hidden="true"></i>
+          <span class="lang-ta">புகார் அளிக்க</span>
+          <span class="lang-en">Report Concern</span>
+        </a>
+
+        <button id="mobileNavToggle" class="mobile-nav-toggle" type="button" aria-label="Toggle navigation"
+          aria-expanded="false" aria-controls="navMenu">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="container section" style="padding-top: 40px;">
+    <div class="legal-layout">
+      <!-- Table of Contents Sidebar -->
+      <aside class="legal-sidebar" aria-label="Table of contents">
+        <h2 class="legal-sidebar-title">
+          <span class="lang-ta">அட்டவணை • CONTENTS</span>
+          <span class="lang-en">TABLE OF CONTENTS</span>
+        </h2>
+        <nav aria-label="Policy sections">
+          <ul class="legal-nav-list">
+            <li>
+              <a href="#introduction" class="legal-nav-link">
+                <span class="lang-ta">1. அறிமுகம்</span>
+                <span class="lang-en">1. Introduction</span>
+              </a>
+            </li>
+            <li>
+              <a href="#zero-tolerance" class="legal-nav-link">
+                <span class="lang-ta">2. CSAE பூஜ்ஜிய சகிப்புத்தன்மை</span>
+                <span class="lang-en">2. Zero-Tolerance Against CSAE</span>
+              </a>
+            </li>
+            <li>
+              <a href="#csam-prohibition" class="legal-nav-link">
+                <span class="lang-ta">3. CSAM தடை</span>
+                <span class="lang-en">3. CSAM Prohibition</span>
+              </a>
+            </li>
+            <li>
+              <a href="#grooming-exploitation" class="legal-nav-link">
+                <span class="lang-ta">4. தூண்டுதல் & சுரண்டல் தடை</span>
+                <span class="lang-en">4. Grooming & Exploitation</span>
+              </a>
+            </li>
+            <li>
+              <a href="#other-prohibited" class="legal-nav-link">
+                <span class="lang-ta">5. பிற தடைசெய்யப்பட்ட உள்ளடக்கம்</span>
+                <span class="lang-en">5. Other Prohibited Content</span>
+              </a>
+            </li>
+            <li>
+              <a href="#reporting" class="legal-nav-link">
+                <span class="lang-ta">6. புகார் அளிக்கும் முறை</span>
+                <span class="lang-en">6. How to Report Concerns</span>
+              </a>
+            </li>
+            <li>
+              <a href="#enforcement" class="legal-nav-link">
+                <span class="lang-ta">7. ஆய்வு & அமலாக்கம்</span>
+                <span class="lang-en">7. Review & Enforcement</span>
+              </a>
+            </li>
+            <li>
+              <a href="#legal-compliance" class="legal-nav-link">
+                <span class="lang-ta">8. சட்டப் பின்பற்றல்</span>
+                <span class="lang-en">8. Compliance with Laws</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" class="legal-nav-link">
+                <span class="lang-ta">9. குழந்தைகள் பாதுகாப்பு தொடர்பு</span>
+                <span class="lang-en">9. Point of Contact</span>
+              </a>
+            </li>
+            <li>
+              <a href="#policy-updates" class="legal-nav-link">
+                <span class="lang-ta">10. கொள்கை புதுப்பிப்புகள்</span>
+                <span class="lang-en">10. Policy Updates</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-meta">
+          <p><strong>App:</strong> Tamil Kavi (தமிழ் கவி)</p>
+          <p><strong>Platform:</strong> Android / Flutter</p>
+          <p><strong>Backend:</strong> Firebase</p>
+          <p><strong>Effective:</strong> 30 December 2026</p>
+          <p style="margin-top: 6px;">
+            <a href="#contact">
+              <i class="fas fa-user-shield" aria-hidden="true"></i>
+              <span class="lang-ta">பாதுகாப்புத் தொடர்பு</span>
+              <span class="lang-en">Safety Point of Contact</span>
+            </a>
+          </p>
+        </div>
+      </aside>
+
+      <!-- Policy Article -->
+      <article class="legal-content-card">
+        <!-- Policy Header -->
+        <header class="legal-header">
+          <div class="safety-hero-row">
+            <div class="shield-emblem" aria-hidden="true">
+              <i class="fas fa-shield-heart"></i>
+            </div>
+            <div>
+              <div class="hero-badge" style="margin-bottom: 10px;">
+                <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                <span class="lang-ta">குழந்தைகள் பாதுகாப்பு &amp; CSAE எதிர்ப்புக் கொள்கை</span>
+                <span class="lang-en">Child Safety Standards &amp; Anti-CSAE Policy</span>
+              </div>
+
+              <h1 class="safety-page-title">
+                <span class="lang-ta">குழந்தைகள் பாதுகாப்புத் தரநிலைகள் கொள்கை</span>
+                <span class="lang-en">Child Safety Standards Policy</span>
+              </h1>
+              <p class="hero-tagline" style="font-size: 1.05rem; margin-top: 6px; margin-bottom: 10px;">
+                <span class="lang-ta">தமிழ் கவி (Tamil Kavi) • உருவாக்குநர்: புகழ் வெங்கட் (Pugazh Venkat)</span>
+                <span class="lang-en">Tamil Kavi (தமிழ் கவி) • Developed by Pugazh Venkat</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="legal-meta-row">
+            <span class="legal-badge">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i>
+              <span class="lang-ta">நடைமுறைத் தேதி: 30 டிசம்பர் 2026</span>
+              <span class="lang-en">Effective Date: 30 December 2026</span>
+            </span>
+            <span>
+              <i class="fas fa-clock-rotate-left" aria-hidden="true"></i>
+              <span class="lang-ta">கடைசி புதுப்பிப்பு: 30 டிசம்பர் 2026</span>
+              <span class="lang-en">Last Updated: 30 December 2026</span>
+            </span>
+            <span>
+              <i class="fab fa-android" aria-hidden="true"></i>
+              <span>Android / Flutter • Firebase</span>
+            </span>
+          </div>
+
+          <div class="safety-quick-links">
+            <a href="#reporting" class="btn-cta">
+              <i class="fas fa-envelope-open-text" aria-hidden="true"></i>
+              <span class="lang-ta">குழந்தைகள் பாதுகாப்புப் புகார்</span>
+              <span class="lang-en">Report Child Safety Concern</span>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <i class="fas fa-user-shield" aria-hidden="true"></i>
+              <span class="lang-ta">பாதுகாப்புத் தொடர்பு அதிகாரி</span>
+              <span class="lang-en">Child Safety Contact</span>
+            </a>
+            <a href="./privacy-policy.html" class="btn-secondary">
+              <i class="fas fa-lock" aria-hidden="true"></i>
+              <span class="lang-ta">தனியுரிமைக் கொள்கை</span>
+              <span class="lang-en">Privacy Policy</span>
+            </a>
+            <a href="./index.html" class="btn-secondary">
+              <i class="fas fa-home" aria-hidden="true"></i>
+              <span class="lang-ta">முகப்பு</span>
+              <span class="lang-en">Back to Home</span>
+            </a>
+          </div>
+        </header>
+
+        <!-- Zero-Tolerance Highlight Banner -->
+        <div class="zero-tolerance-banner" role="note" aria-label="Zero-Tolerance CSAE Statement">
+          <div class="lang-ta">
+            <div class="zero-tolerance-label">
+              <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+              <span>முக்கிய அறிவிப்பு • ZERO-TOLERANCE STATEMENT</span>
+            </div>
+            <p>
+              தமிழ் கவி (Tamil Kavi) செயலி குழந்தைகள் பாலியல் துஷ்பிரயோகம் மற்றும் சுரண்டல் (Child Sexual Abuse and
+              Exploitation — CSAE) மற்றும் குழந்தைகள் பாலியல் துஷ்பிரயோகப் பொருட்கள் (Child Sexual Abuse Material — CSAM)
+              ஆகியவற்றுக்கு எதிராகக் கடுமையான பூஜ்ஜிய சகிப்புத்தன்மைக் கொள்கையைக் கொண்டுள்ளது.
+            </p>
+          </div>
+          <div class="lang-en">
+            <div class="zero-tolerance-label">
+              <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+              <span>CORE COMMITMENT • ZERO-TOLERANCE STATEMENT</span>
+            </div>
+            <p>
+              Tamil Kavi (தமிழ் கவி) maintains strict zero tolerance for Child Sexual Abuse and Exploitation (CSAE) and
+              Child Sexual Abuse Material (CSAM) in any form, anywhere on our platform.
+            </p>
+          </div>
+        </div>
+
+        <!-- ==================== Section A: Introduction ==================== -->
+        <section class="legal-section" id="introduction">
+          <div class="lang-ta">
+            <h2>1. அறிமுகம்</h2>
+            <span class="en-subtitle">A. INTRODUCTION</span>
+            <p>
+              <strong>தமிழ் கவி (Tamil Kavi)</strong> என்பது புகழ் வெங்கட் (Pugazh Venkat) அவர்களால் Flutter மற்றும்
+              Android தொழில்நுட்பத்தில் உருவாக்கப்பட்டு, Firebase பின்புலத்துடன் (Backend) இயக்கப்படும் ஒரு தமிழ் கவிதை
+              இலக்கியச் செயலியாகும். அனைத்துப் பயனர்களுக்கும் பாதுகாப்பான சூழலைப் பேணுவதற்கும், குழந்தைகளைத்
+              துஷ்பிரயோகம், சுரண்டல், பாலியல் தூண்டுதல் (grooming), மற்றும் தீங்கு விளைவிக்கும் உள்ளடக்கங்களிலிருந்து
+              பாதுகாப்பதற்கும் தமிழ் கவி முழுமையாக உறுதிபூண்டுள்ளது.
+            </p>
+            <p>
+              இக்கொள்கையானது <strong>அனைத்துப் பயனர்கள், பதிவிடப்பட்ட கவிதைகள், சுயவிவரம் தொடர்பான தகவல்கள், மற்றும்
+                தமிழ் கவி செயலியுடன் தொடர்புடைய பிற உள்ளடக்கங்கள் அல்லது செயல்பாடுகள்</strong> அனைத்திற்கும்
+              பொருந்தும்.
+            </p>
+            <h3>தற்போதைய செயலி வசதிகள் மற்றும் வெளிப்படைத்தன்மை</h3>
+            <p>
+              செயலியில் தற்போது உள்ள வசதிகள் குறித்த துல்லியமான விவரம் கீழே வழங்கப்பட்டுள்ளது:
+            </p>
+            <div class="status-table-wrap">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th scope="col">வசதி / அம்சம்</th>
+                    <th scope="col">தற்போதைய நிலை</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>தமிழ் கவிதைகளைப் பதிவிடுதல் (Publish Tamil poems)</td>
+                    <td><span class="status-badge status-available">கிடைக்கிறது</span></td>
+                  </tr>
+                  <tr>
+                    <td>பொதுக் கவிதைப் பகிர்வுப் பக்கம் (Public feed) — யார் வேண்டுமானாலும் பொதுக் கவிதைகளைப் பார்க்கலாம்</td>
+                    <td><span class="status-badge status-available">கிடைக்கிறது</span></td>
+                  </tr>
+                  <tr>
+                    <td>பயனர் சுயவிவரங்கள் தனிப்பட்டவை (Private user profiles)</td>
+                    <td><span class="status-badge status-available">தனிப்பட்டது</span></td>
+                  </tr>
+                  <tr>
+                    <td>கருத்துப் பிரிவு (Comments)</td>
+                    <td><span class="status-badge status-not-implemented">கிடைக்கவில்லை</span></td>
+                  </tr>
+                  <tr>
+                    <td>கவிதையைப் புகாரளிக்கும் வசதி (Report Poem)</td>
+                    <td><span class="status-badge status-not-implemented">இன்னும் செயல்படுத்தப்படவில்லை</span></td>
+                  </tr>
+                  <tr>
+                    <td>பயனரைப் புகாரளிக்கும் வசதி (Report User)</td>
+                    <td><span class="status-badge status-not-implemented">இன்னும் செயல்படுத்தப்படவில்லை</span></td>
+                  </tr>
+                  <tr>
+                    <td>பயனரைத் தடுக்கும் வசதி (Block User)</td>
+                    <td><span class="status-badge status-not-implemented">இன்னும் செயல்படுத்தப்படவில்லை</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              தற்போது செயலியின் உள்ளே புகாரளிக்கும் அல்லது தடுக்கும் வசதிகள் செயல்படுத்தப்படவில்லை என்பதால்,
+              குழந்தைகள் பாதுகாப்பு தொடர்பான எந்தவொரு கவலையையும் கீழே உள்ள <a href="#reporting">புகார் அளிக்கும்
+                மின்னஞ்சல்</a> வழியாக நேரடியாக உருவாக்குநருக்குத் தெரிவிக்கலாம்.
+            </p>
+          </div>
+
+          <div class="lang-en">
+            <h2>1. Introduction</h2>
+            <span class="en-subtitle">A. INTRODUCTION</span>
+            <p>
+              <strong>Tamil Kavi (தமிழ் கவி)</strong> is an Android application developed by <strong>Pugazh
+                Venkat</strong> using Flutter and backed by Firebase. We are committed to maintaining a safe environment
+              for all users and protecting children from abuse, exploitation, grooming, and harmful content.
+            </p>
+            <p>
+              This Child Safety Standards Policy applies to <strong>all users, published poems, profile-related
+                information, and any other content or activity associated with Tamil Kavi</strong>.
+            </p>
+            <h3>Current Application Status &amp; Transparency</h3>
+            <p>
+              To ensure full accuracy regarding how Tamil Kavi currently operates, the table below summarizes existing
+              features and features that are not yet implemented:
+            </p>
+            <div class="status-table-wrap">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Application Feature</th>
+                    <th scope="col">Current Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Publishing Tamil poems</td>
+                    <td><span class="status-badge status-available">Available</span></td>
+                  </tr>
+                  <tr>
+                    <td>Public poem feed (anyone can view published public poems)</td>
+                    <td><span class="status-badge status-available">Available</span></td>
+                  </tr>
+                  <tr>
+                    <td>Private user profiles</td>
+                    <td><span class="status-badge status-available">Private</span></td>
+                  </tr>
+                  <tr>
+                    <td>Comments</td>
+                    <td><span class="status-badge status-not-implemented">Not available</span></td>
+                  </tr>
+                  <tr>
+                    <td>In-app Report Poem feature</td>
+                    <td><span class="status-badge status-not-implemented">Not implemented yet</span></td>
+                  </tr>
+                  <tr>
+                    <td>In-app Report User feature</td>
+                    <td><span class="status-badge status-not-implemented">Not implemented yet</span></td>
+                  </tr>
+                  <tr>
+                    <td>In-app Block User feature</td>
+                    <td><span class="status-badge status-not-implemented">Not implemented yet</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Because in-app reporting and blocking controls are not yet implemented, please use our direct email
+              reporting channel in <a href="#reporting">Section 6: How to Report Child Safety Concerns</a> to report any
+              child-safety concern.
+            </p>
+          </div>
+        </section>
+
+        <!-- ==================== Section B: Zero-Tolerance Policy Against CSAE ==================== -->
+        <section class="legal-section" id="zero-tolerance">
+          <div class="lang-ta">
+            <h2>2. CSAE-க்கு எதிரான பூஜ்ஜிய சகிப்புத்தன்மைக் கொள்கை</h2>
+            <span class="en-subtitle">B. ZERO-TOLERANCE POLICY AGAINST CSAE</span>
+            <p>
+              தமிழ் கவி <strong>குழந்தைகள் பாலியல் துஷ்பிரயோகம் மற்றும் சுரண்டலுக்கு (Child Sexual Abuse and Exploitation —
+                CSAE)</strong> எதிராகப் <strong>பூஜ்ஜிய சகிப்புத்தன்மை (Zero Tolerance)</strong> கொள்கையைக்
+              கடைப்பிடிக்கிறது. பின்வரும் அனைத்துச் செயல்களும் கடுமையாகத் தடைசெய்யப்பட்டுள்ளன:
+            </p>
+            <ul>
+              <li>குழந்தைகள் பாலியல் துஷ்பிரயோகம் அல்லது சுரண்டல்.</li>
+              <li>குழந்தைகள் பாலியல் துஷ்பிரயோகப் பொருட்கள் (Child Sexual Abuse Material — CSAM).</li>
+              <li>மைனர் (18 வயதுக்குட்பட்டோர்) ஒருவரைப் பாலியல் நோக்கத்துடன் தூண்டுதல் (Grooming) அல்லது தூண்ட முயலுதல்.</li>
+              <li>மைனர்களிடம் பாலியல் தொடர்பு அல்லது பாலியல் செயல் கோருதல் (Sexual solicitation of minors).</li>
+              <li>குழந்தைகளை ஈடுபடுத்திய பாலியல் மிரட்டல் (Sextortion involving children).</li>
+              <li>குழந்தைகளின் பாலியல் சுரண்டல் அல்லது மனிதக் கடத்தல் (Sexual exploitation or trafficking of children).</li>
+              <li>CSAM-ஐ ஊக்குவித்தல், விளம்பரப்படுத்துதல், கோருதல், உருவாக்குதல், பதிவேற்றுதல், பகிர்தல் அல்லது விநியோகித்தல்.</li>
+              <li>மைனர்களைப் பாலியல் ரீதியாகச் சித்தரிக்கும் உள்ளடக்கம் (Content that sexualizes minors).</li>
+              <li>பாலியல் நோக்கங்களுக்காக மைனர்களைத் தொடர்புகொள்ள அல்லது திசைதிருப்ப முயலுதல்.</li>
+              <li>குழந்தைகள் துஷ்பிரயோகம் அல்லது ஆபத்திற்கு வழிவகுக்கும் எந்தவொரு செயல்பாடும்.</li>
+            </ul>
+            <div class="notice-box danger">
+              <h5>அனைத்து வடிவங்களுக்கும் பொருந்தும்</h5>
+              <p>
+                இந்தத் தடைகள் உள்ளடக்கம் ஒரு <strong>கவிதை, கதை, படம், சுயவிவரத் தகவல், அல்லது வேறு எந்த வடிவத்தில்</strong>
+                இருந்தாலும் சமமாகப் பொருந்தும்.
+              </p>
+            </div>
+          </div>
+
+          <div class="lang-en">
+            <h2>2. Zero-Tolerance Policy Against CSAE</h2>
+            <span class="en-subtitle">B. ZERO-TOLERANCE POLICY AGAINST CSAE</span>
+            <p>
+              Tamil Kavi has <strong>zero tolerance for Child Sexual Abuse and Exploitation (CSAE)</strong>. The
+              following conduct and content are strictly prohibited on or through Tamil Kavi:
+            </p>
+            <ul>
+              <li>Child sexual abuse or exploitation.</li>
+              <li>Child sexual abuse material (CSAM).</li>
+              <li>Grooming or attempting to groom a minor.</li>
+              <li>Sexual solicitation of minors.</li>
+              <li>Sextortion involving children.</li>
+              <li>Sexual exploitation or trafficking of children.</li>
+              <li>Encouraging, promoting, requesting, creating, uploading, sharing, or distributing CSAM.</li>
+              <li>Content that sexualizes minors.</li>
+              <li>Attempts to contact or manipulate minors for sexual purposes.</li>
+              <li>Any activity that facilitates child abuse or endangerment.</li>
+            </ul>
+            <div class="notice-box danger">
+              <h5>Applies to All Formats</h5>
+              <p>
+                These rules apply strictly regardless of whether the content is presented as a <strong>poem, story,
+                  image, profile information, or any other format</strong>.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Section C: CSAM Prohibition ==================== -->
+        <section class="legal-section" id="csam-prohibition">
+          <div class="lang-ta">
+            <h2>3. CSAM தடை (CSAM Prohibition)</h2>
+            <span class="en-subtitle">C. CSAM PROHIBITION</span>
+            <p>
+              தமிழ் கவி வழியாக <strong>குழந்தைகள் பாலியல் துஷ்பிரயோகப் பொருட்களை (CSAM)</strong> உருவாக்குதல்,
+              பதிவேற்றுதல், சேமித்தல், கோருதல், பகிர்தல் அல்லது விநியோகித்தல் ஆகியவை <strong>கடுமையாகத்
+                தடைசெய்யப்பட்டுள்ளன</strong>.
+            </p>
+            <ul>
+              <li>இத்தகைய பொருட்கள் தமிழ் கவி செயலியில் முற்றிலும் அனுமதிக்கப்படவில்லை.</li>
+              <li>சந்தேகத்திற்குரிய CSAM குறித்து தமிழ் கவிக்கு <strong>உண்மையான அறிவு (actual knowledge)</strong>
+                கிடைக்கும்போது, உரிய நடவடிக்கை எடுக்கப்படும்.</li>
+              <li>பொருந்தும் சட்டத்திற்கு உட்பட்டு, விதிமீறும் உள்ளடக்கத்திற்கான அணுகலைக் கட்டுப்படுத்துதல் அல்லது
+                அதனை நீக்குதல் மற்றும் தொடர்புடைய கணக்கின் மீது நடவடிக்கை எடுத்தல் ஆகியவை இதில் அடங்கும்.</li>
+              <li>உறுதிசெய்யப்பட்ட CSAM நிகழ்வுகள் பொருத்தமான சட்ட மற்றும் குழந்தைகள் பாதுகாப்பு புகார் நடைமுறைகள்
+                வழியாகக் கையாளப்படும்.</li>
+            </ul>
+            <div class="safety-warning-box" role="alert">
+              <strong class="warning-title">
+                <i class="fas fa-ban" aria-hidden="true"></i>
+                <span>முக்கியப் பாதுகாப்பு எச்சரிக்கை</span>
+              </strong>
+              <p>
+                சந்தேகத்திற்குரிய CSAM உள்ளடக்கத்தை ஆதாரமாகப் <strong>பதிவிறக்கம் செய்யவோ, நகலெடுக்கவோ, முன்னனுப்பவோ,
+                  அல்லது மின்னஞ்சலில் இணைத்து அனுப்பவோ வேண்டாம்</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="lang-en">
+            <h2>3. CSAM Prohibition</h2>
+            <span class="en-subtitle">C. CSAM PROHIBITION</span>
+            <p>
+              Creating, uploading, storing, requesting, sharing, or distributing <strong>Child Sexual Abuse Material
+                (CSAM)</strong> through Tamil Kavi is strictly prohibited.
+            </p>
+            <ul>
+              <li>Such material is strictly prohibited in all areas and formats of Tamil Kavi.</li>
+              <li>Tamil Kavi will take appropriate action when it obtains <strong>actual knowledge</strong> of
+                suspected CSAM.</li>
+              <li>Appropriate action may include restricting access to or removing violating content and taking action
+                against the associated account, consistent with applicable law.</li>
+              <li>Confirmed cases will be handled through appropriate legal and child-safety reporting procedures.</li>
+            </ul>
+            <div class="safety-warning-box" role="alert">
+              <strong class="warning-title">
+                <i class="fas fa-ban" aria-hidden="true"></i>
+                <span>Important Safety Instruction</span>
+              </strong>
+              <p>
+                <strong>Never download, copy, forward, or attach suspected CSAM as evidence.</strong> Tamil Kavi will
+                never ask users to send, save, or redistribute suspected CSAM.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Section D: Child Grooming and Exploitation ==================== -->
+        <section class="legal-section" id="grooming-exploitation">
+          <div class="lang-ta">
+            <h2>4. குழந்தைகள் தூண்டுதல் மற்றும் சுரண்டல் தடை</h2>
+            <span class="en-subtitle">D. CHILD GROOMING AND EXPLOITATION</span>
+            <p>பின்வரும் தூண்டுதல் மற்றும் சுரண்டல் நடவடிக்கைகள் தமிழ் கவி செயலியில் முற்றிலும் தடைசெய்யப்பட்டுள்ளன:</p>
+            <ul>
+              <li>பாலியல் சுரண்டலுக்காக மைனர்களுடன் உறவுகளை உருவாக்குதல்.</li>
+              <li>குழந்தைகளைத் திசைதிருப்புதல் அல்லது அச்சுறுத்துதல்.</li>
+              <li>மைனர்களிடம் பாலியல் படங்கள் அல்லது காணொளிகளைக் கோருதல்.</li>
+              <li>மைனர்களைப் பிளாக்மெயில் செய்தல் அல்லது பாலியல் மிரட்டலில் (sextortion) ஈடுபடுதல்.</li>
+              <li>சுரண்டலுக்காக மைனர்களுடனான தொடர்புகளைப் பிற தளங்களுக்கு மாற்ற முயலுதல்.</li>
+            </ul>
+          </div>
+
+          <div class="lang-en">
+            <h2>4. Child Grooming and Exploitation</h2>
+            <span class="en-subtitle">D. CHILD GROOMING AND EXPLOITATION</span>
+            <p>Tamil Kavi strictly prohibits any predatory behavior directed at minors, including:</p>
+            <ul>
+              <li>Building relationships with minors for sexual exploitation.</li>
+              <li>Manipulating or threatening children.</li>
+              <li>Asking minors for sexual images or videos.</li>
+              <li>Blackmailing or sextorting minors.</li>
+              <li>Attempting to move interactions with minors to other platforms for exploitation.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ==================== Section E: Other Prohibited Content ==================== -->
+        <section class="legal-section" id="other-prohibited">
+          <div class="lang-ta">
+            <h2>5. பிற தடைசெய்யப்பட்ட உள்ளடக்கங்கள்</h2>
+            <span class="en-subtitle">E. OTHER PROHIBITED CONTENT</span>
+            <p>CSAE மற்றும் CSAM-க்கு மேலதிகமாக, பின்வரும் உள்ளடக்கங்களும் தமிழ் கவி செயலியில் தடைசெய்யப்பட்டுள்ளன:</p>
+            <ul>
+              <li>துன்புறுத்தல் மற்றும் அச்சுறுத்தல்கள் (Harassment and threats).</li>
+              <li>வெறுப்புப் பேச்சு மற்றும் அவதூறான உள்ளடக்கம் (Hate speech and abusive content).</li>
+              <li>பாலியல் சுரண்டல் (Sexual exploitation).</li>
+              <li>ஆள்மாறாட்டம் (Impersonation).</li>
+              <li>குழந்தைகளுக்குத் தீங்கு விளைவிப்பதை ஊக்குவிக்கும் உள்ளடக்கம் (Content that encourages harm to children).</li>
+              <li>ஸ்பேம் மற்றும் தீங்கிழைக்கும் செயல்பாடுகள் (Spam and malicious activity).</li>
+            </ul>
+          </div>
+
+          <div class="lang-en">
+            <h2>5. Other Prohibited Content</h2>
+            <span class="en-subtitle">E. OTHER PROHIBITED CONTENT</span>
+            <p>In addition to CSAE and CSAM, the following content and behavior are strictly prohibited on Tamil Kavi:</p>
+            <ul>
+              <li>Harassment and threats.</li>
+              <li>Hate speech and abusive content.</li>
+              <li>Sexual exploitation.</li>
+              <li>Impersonation.</li>
+              <li>Content that encourages harm to children.</li>
+              <li>Spam and malicious activity.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ==================== Section F: How to Report Child Safety Concerns ==================== -->
+        <section class="legal-section" id="reporting">
+          <div class="lang-ta">
+            <h2>6. குழந்தைகள் பாதுகாப்பு குறித்த புகார்களைத் தெரிவிக்கும் முறை</h2>
+            <span class="en-subtitle">F. HOW TO REPORT CHILD SAFETY CONCERNS</span>
+
+            <div class="highlight-card">
+              <h3>
+                <i class="fas fa-envelope-circle-check" aria-hidden="true"></i>
+                <span>நேரடி புகார் மின்னஞ்சல்</span>
+              </h3>
+              <p>
+                சந்தேகத்திற்குரிய குழந்தைகள் சுரண்டல், பாலியல் தூண்டுதல் (grooming), CSAM, அல்லது பிற குழந்தைகள்
+                பாதுகாப்புக் கவலைகளைப் புகாரளிக்கப் பயனர்கள் நேரடியாக உருவாக்குநரை மின்னஞ்சல் மூலம் தொடர்புகொள்ளலாம்:
+              </p>
+              <a href="mailto:pugazh24.official@gmail.com" class="email-pill-link">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>pugazh24.official@gmail.com</span>
+              </a>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
+                <em>குறிப்பு:</em> தமிழ் கவி செயலியில் <strong>Report Poem</strong>, <strong>Report User</strong>, மற்றும்
+                <strong>Block User</strong> ஆகிய செயலியினுள் இருக்கும் வசதிகள் இன்னும் செயல்படுத்தப்படவில்லை. தற்போது
+                மேற்கண்ட மின்னஞ்சல் மட்டுமே குழந்தைகள் பாதுகாப்புப் புகார்களுக்கான அதிகாரப்பூர்வ வழியாகும்.
+              </p>
+            </div>
+
+            <h3>புகாரில் பகிர வேண்டிய பாதுகாப்பான அடையாளத் தகவல்கள்</h3>
+            <p>பாதுகாப்பான முறையில் மதிப்பாய்வு செய்ய உதவும் பின்வரும் தகவல்களை மட்டும் வழங்கவும்:</p>
+            <ul>
+              <li>கிடைத்தால், தொடர்புடைய கவிதை ஐடி (Poem ID) அல்லது பொது இணைய முகவரி (Public URL).</li>
+              <li>கிடைத்தால், தொடர்புடைய பயனர் அடையாள எண் / பெயர் (User identifier).</li>
+              <li>குழந்தைகள் பாதுகாப்பு குறித்த கவலையின் சுருக்கமான விளக்கம்.</li>
+              <li>ஏதேனும் தொடர்புடைய புகார் குறிப்பு எண் (Report reference), இருப்பின்.</li>
+            </ul>
+
+            <div class="safety-warning-box" role="alert">
+              <strong class="warning-title">
+                <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                <span>மின்னஞ்சலில் இணைக்கக் கூடாதவை</span>
+              </strong>
+              <p>
+                சந்தேகத்திற்குரிய CSAM பொருட்களை எப்போதும் <strong>இணைக்கவோ, பதிவிறக்கம் செய்யவோ, முன்னனுப்பவோ,
+                  அல்லது மறுபகிர்வு செய்யவோ வேண்டாம்</strong>. பாதுகாப்பான உரை விவரங்களை மட்டுமே அனுப்பவும்.
+              </p>
+            </div>
+          </div>
+
+          <div class="lang-en">
+            <h2>6. How to Report Child Safety Concerns</h2>
+            <span class="en-subtitle">F. HOW TO REPORT CHILD SAFETY CONCERNS</span>
+
+            <div class="highlight-card">
+              <h3>
+                <i class="fas fa-envelope-circle-check" aria-hidden="true"></i>
+                <span>Direct Child Safety Reporting Email</span>
+              </h3>
+              <p>
+                Users, parents, guardians, and members of the public can contact the developer directly to report
+                suspected child exploitation, grooming, CSAM, or any other child-safety concern related to Tamil Kavi:
+              </p>
+              <a href="mailto:pugazh24.official@gmail.com" class="email-pill-link">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>pugazh24.official@gmail.com</span>
+              </a>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
+                <em>Transparency note:</em> In-app <strong>Report Poem</strong>, <strong>Report User</strong>, and
+                <strong>Block User</strong> features are <strong>not currently implemented</strong> in Tamil Kavi. Direct
+                email to <a href="mailto:pugazh24.official@gmail.com">pugazh24.official@gmail.com</a> is the current
+                reporting channel.
+              </p>
+            </div>
+
+            <h3>Safe Identifying Information to Include</h3>
+            <p>To help us locate and review a concern safely, please provide only safe identifying information such as:</p>
+            <ul>
+              <li>Relevant poem ID or public URL, if available.</li>
+              <li>Relevant user identifier, if available.</li>
+              <li>A brief description of the concern.</li>
+              <li>Any relevant report reference, if available.</li>
+            </ul>
+
+            <div class="safety-warning-box" role="alert">
+              <strong class="warning-title">
+                <i class="fas fa-triangle-exclamation" aria-hidden="true"></i>
+                <span>Do Not Attach or Share Suspected CSAM</span>
+              </strong>
+              <p>
+                <strong>Never attach, download, forward, or redistribute suspected CSAM.</strong> Send only written,
+                safe identifying details so the concern can be reviewed responsibly.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Section G: Review and Enforcement ==================== -->
+        <section class="legal-section" id="enforcement">
+          <div class="lang-ta">
+            <h2>7. ஆய்வு மற்றும் அமலாக்கக் கொள்கை</h2>
+            <span class="en-subtitle">G. REVIEW AND ENFORCEMENT</span>
+            <p>குழந்தைகள் சுரண்டல் மற்றும் பாதுகாப்பு தொடர்பான புகார்களை தமிழ் கவி பின்வரும் கொள்கைகளின்படி கையாள்கிறது:</p>
+            <ul>
+              <li>குழந்தைகள் சுரண்டல் குறித்த கவலைகள் தீவிரமான பாதுகாப்பு விஷயங்களாகக் கருதப்படுகின்றன.</li>
+              <li>பெறப்படும் புகார்கள் மற்றும் நம்பத்தகுந்த கவலைகள் மதிப்பாய்வு செய்யப்படும்.</li>
+              <li>விதிமீறும் உள்ளடக்கங்கள் கட்டுப்படுத்தப்படவோ அல்லது நீக்கப்படவோ கூடும்.</li>
+              <li>தீவிரமான விதிமீறல்களில் ஈடுபடும் கணக்குகள், உரிய மதிப்பாய்விற்கு உட்பட்டுக் கட்டுப்படுத்தப்படவோ அல்லது
+                நிரந்தரமாக நிறுத்தப்படவோ கூடும்.</li>
+              <li>உறுதிசெய்யப்பட்ட CSAM நிகழ்வுகள் பொருந்தும் சட்டங்கள் மற்றும் பொருத்தமான பிராந்தியப் புகார்
+                நடைமுறைகளின்படி கையாளப்படும்.</li>
+              <li>தொடர்புடைய பதிவுகள் பாதுகாப்பாகவும், பொருந்தும் சட்டம் அனுமதிக்கும் வகையில் மட்டுமே கையாளப்படும்.</li>
+            </ul>
+            <div class="notice-box">
+              <h5>தற்போதைய செயல்பாட்டு நிலை குறித்த தெளிவுபடுத்தல்</h5>
+              <p>
+                தமிழ் கவி தற்போது தானியங்கி உள்ளடக்கக் கண்டறிதல் (automated detection systems) அல்லது தனிப்பட்ட
+                நிர்வாக மதிப்பாய்வுப் பலகை (admin moderation dashboard) செயல்பாட்டில் இருப்பதாகவோ, குறிப்பிட்ட
+                உத்தரவாதமளிக்கப்பட்ட பதில் நேரம் (guaranteed response time) உள்ளதாகவோ கூறவில்லை. புகார்கள்
+                மின்னஞ்சல் வழியாகப் பெறப்பட்டு உருவாக்குநரால் மதிப்பாய்வு செய்யப்படும்.
+              </p>
+            </div>
+          </div>
+
+          <div class="lang-en">
+            <h2>7. Review and Enforcement</h2>
+            <span class="en-subtitle">G. REVIEW AND ENFORCEMENT</span>
+            <p>Tamil Kavi applies the following enforcement principles to child-safety concerns:</p>
+            <ul>
+              <li>Child exploitation concerns are treated as serious safety matters.</li>
+              <li>Reports and credible concerns will be reviewed.</li>
+              <li>Violating content may be restricted or removed.</li>
+              <li>Accounts involved in serious violations may be restricted or terminated, subject to appropriate
+                review.</li>
+              <li>Confirmed CSAM will be handled according to applicable laws and appropriate regional reporting
+                procedures.</li>
+              <li>Relevant records will be handled securely and only as permitted by applicable law.</li>
+            </ul>
+            <div class="notice-box">
+              <h5>Accuracy Note on Current Capabilities</h5>
+              <p>
+                Tamil Kavi does not claim that automated detection systems, an automated moderation pipeline, or an
+                admin moderation dashboard are currently active, and does not state a guaranteed response time. Reports
+                submitted by email are reviewed directly by the developer.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Section H: Compliance with Applicable Laws ==================== -->
+        <section class="legal-section" id="legal-compliance">
+          <div class="lang-ta">
+            <h2>8. பொருந்தும் சட்டங்களைப் பின்பற்றுதல்</h2>
+            <span class="en-subtitle">H. COMPLIANCE WITH APPLICABLE LAWS</span>
+            <p>
+              தமிழ் கவி பொருந்தும் அனைத்துக் குழந்தைகள் பாதுகாப்புச் சட்டங்களையும் விதிமுறைகளையும் பின்பற்ற
+              உறுதிபூண்டுள்ளது.
+            </p>
+            <p>
+              பொருந்தும் சட்டத்தின் தேவைகளுக்கு ஏற்ப, உறுதிசெய்யப்பட்ட CSAM நிகழ்வுகளைத் தொடர்புடைய தகுதிவாய்ந்த
+              பிராந்திய அதிகாரிகளிடம் (relevant competent regional authority) புகாரளிப்பதற்கான பொருத்தமான செயல்முறையைப்
+              பராமரிக்கத் தமிழ் கவி உறுதிபூண்டுள்ளது.
+            </p>
+            <p>
+              இக்கொள்கையானது எந்தவொரு குறிப்பிட்ட சட்டப் புகார் ஒப்பந்தமோ அல்லது கூட்டாண்மையோ ஏற்கனவே
+              நடைமுறையில் உள்ளதாகக் கூறவில்லை.
+            </p>
+          </div>
+
+          <div class="lang-en">
+            <h2>8. Compliance with Applicable Laws</h2>
+            <span class="en-subtitle">H. COMPLIANCE WITH APPLICABLE LAWS</span>
+            <p>
+              Tamil Kavi is committed to following applicable child-safety laws and regulations.
+            </p>
+            <p>
+              Tamil Kavi commits to maintaining an appropriate process for reporting confirmed CSAM to the relevant
+              competent regional authority, as required by applicable law.
+            </p>
+            <p>
+              This policy does not claim that a specific legal reporting arrangement or formal partnership with an
+              external reporting organization already exists.
+            </p>
+          </div>
+        </section>
+
+        <!-- ==================== Section I: Designated Child Safety Point of Contact ==================== -->
+        <section class="legal-section" id="contact">
+          <div class="lang-ta">
+            <h2>9. நியமிக்கப்பட்ட குழந்தைகள் பாதுகாப்புத் தொடர்பு அதிகாரி</h2>
+            <span class="en-subtitle">I. DESIGNATED CHILD SAFETY POINT OF CONTACT</span>
+
+            <div class="highlight-card">
+              <h3>
+                <i class="fas fa-user-shield" aria-hidden="true"></i>
+                <span>Designated Child Safety Point of Contact</span>
+              </h3>
+              <div class="contact-details-grid">
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">பெயர் / Name</span>
+                  <span class="contact-detail-value">Pugazh Venkat (புகழ் வெங்கட்)</span>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">பதவி / Role</span>
+                  <span class="contact-detail-value">Developer and Child Safety Point of Contact</span>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">மின்னஞ்சல் / Email</span>
+                  <span class="contact-detail-value">
+                    <a href="mailto:pugazh24.official@gmail.com">pugazh24.official@gmail.com</a>
+                  </span>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">இணையதளம் / Website</span>
+                  <span class="contact-detail-value">
+                    <a href="https://pugazhvenkat.github.io/tamilkavi-website/">pugazhvenkat.github.io/tamilkavi-website/</a>
+                  </span>
+                </div>
+              </div>
+              <a href="mailto:pugazh24.official@gmail.com" class="email-pill-link">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>pugazh24.official@gmail.com</span>
+              </a>
+              <p style="margin-bottom: 0;">
+                தமிழ் கவியின் குழந்தைகள் பாதுகாப்புத் தரநிலைகள், மதிப்பாய்வு நடைமுறைகள் மற்றும் அமலாக்க முறைகள்
+                குறித்துக் <strong>குழந்தைகள் பாதுகாப்புப் புகார்களைப் பெறுவதற்கும் Google Play-உடன்
+                  தொடர்புகொள்வதற்கும்</strong> இந்தத் தொடர்பு அதிகாரி பொறுப்பாவார்.
+              </p>
+            </div>
+          </div>
+
+          <div class="lang-en">
+            <h2>9. Designated Child Safety Point of Contact</h2>
+            <span class="en-subtitle">I. DESIGNATED CHILD SAFETY POINT OF CONTACT</span>
+
+            <div class="highlight-card">
+              <h3>
+                <i class="fas fa-user-shield" aria-hidden="true"></i>
+                <span>Designated Child Safety Point of Contact</span>
+              </h3>
+              <div class="contact-details-grid">
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">Name</span>
+                  <span class="contact-detail-value">Pugazh Venkat</span>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">Role</span>
+                  <span class="contact-detail-value">Developer and Child Safety Point of Contact</span>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">Email</span>
+                  <span class="contact-detail-value">
+                    <a href="mailto:pugazh24.official@gmail.com">pugazh24.official@gmail.com</a>
+                  </span>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="contact-detail-label">Website</span>
+                  <span class="contact-detail-value">
+                    <a href="https://pugazhvenkat.github.io/tamilkavi-website/">pugazhvenkat.github.io/tamilkavi-website/</a>
+                  </span>
+                </div>
+              </div>
+              <a href="mailto:pugazh24.official@gmail.com" class="email-pill-link">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>pugazh24.official@gmail.com</span>
+              </a>
+              <p style="margin-bottom: 0;">
+                This designated contact is responsible for receiving child-safety concerns and communicating with
+                <strong>Google Play</strong> regarding Tamil Kavi's child-safety standards, review procedures, and
+                enforcement practices.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== Section J: Policy Updates ==================== -->
+        <section class="legal-section" id="policy-updates" style="margin-bottom: 0;">
+          <div class="lang-ta">
+            <h2>10. கொள்கை புதுப்பிப்புகள்</h2>
+            <span class="en-subtitle">J. POLICY UPDATES</span>
+            <p>
+              செயலியின் வசதிகள், பாதுகாப்பு நடைமுறைகள், அல்லது பொருந்தும் தேவைகள் மாறும்போது இந்தக் குழந்தைகள்
+              பாதுகாப்புத் தரநிலைகள் கொள்கை புதுப்பிக்கப்படலாம். புதுப்பிக்கப்பட்ட பதிப்பு இத்தளத்தில் வெளியிடப்பட்டு,
+              கீழே உள்ள <em>கடைசி புதுப்பிப்புத் தேதி</em> மாற்றப்படும்.
+            </p>
+            <div class="policy-dates-grid">
+              <div class="contact-detail-item">
+                <span class="contact-detail-label">நடைமுறைத் தேதி / Effective Date</span>
+                <span class="contact-detail-value">30 டிசம்பர் 2026 (30 December 2026)</span>
+              </div>
+              <div class="contact-detail-item">
+                <span class="contact-detail-label">கடைசி புதுப்பிப்பு / Last Updated</span>
+                <span class="contact-detail-value">30 டிசம்பர் 2026 (30 December 2026)</span>
+              </div>
+            </div>
+            <p style="margin-top: 18px; margin-bottom: 0;">
+              தொடர்புடைய பக்கங்கள்:
+              <a href="./index.html">தமிழ் கவி முகப்பு</a> •
+              <a href="./privacy-policy.html">தனியுரிமைக் கொள்கை</a> •
+              <a href="./terms.html">விதிமுறைகள்</a> •
+              <a href="./delete-account.html">கணக்கு நீக்கம்</a>
+            </p>
+          </div>
+
+          <div class="lang-en">
+            <h2>10. Policy Updates</h2>
+            <span class="en-subtitle">J. POLICY UPDATES</span>
+            <p>
+              This Child Safety Standards Policy may be updated when application features, safety procedures, or
+              applicable requirements change. When updates are made, the revised version will be published on this page
+              with an updated Last Updated date below.
+            </p>
+            <div class="policy-dates-grid">
+              <div class="contact-detail-item">
+                <span class="contact-detail-label">Effective Date</span>
+                <span class="contact-detail-value">30 December 2026</span>
+              </div>
+              <div class="contact-detail-item">
+                <span class="contact-detail-label">Last Updated</span>
+                <span class="contact-detail-value">30 December 2026</span>
+              </div>
+            </div>
+            <p style="margin-top: 18px; margin-bottom: 0;">
+              Related pages:
+              <a href="./index.html">Tamil Kavi Home</a> •
+              <a href="./privacy-policy.html">Privacy Policy</a> •
+              <a href="./terms.html">Terms of Service</a> •
+              <a href="./delete-account.html">Delete Account</a>
+            </p>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand-link">
+            <div class="brand-medallion" style="width: 42px; height: 42px;">
+              <img src="./assets/images/app_logo.jpg" alt="Tamil Kavi Logo">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-title" style="font-size: 1.25rem;">
+                <span class="lang-ta">தமிழ் கவி</span>
+                <span class="lang-en">Tamil Kavi</span>
+              </span>
+              <span class="brand-subtitle">TAMIL KAVI SUITE</span>
+            </div>
+          </a>
+          <p>
+            <span class="lang-ta">
+              அன்னைத் தமிழின் சொல்வளம், கவிதை நயம், மற்றும் பாட்டுத் திறத்தை உலகெங்கும் உள்ள தமிழ் நெஞ்சங்களுக்குக்
+              கொண்டு சேர்க்கும் ஒரு தூய இலக்கிய மேடை.
+            </span>
+            <span class="lang-en">
+              A dedicated literary sanctuary celebrating classical and contemporary Tamil poetry for readers and
+              creators worldwide.
+            </span>
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">
+            <span class="lang-ta">வழிகாட்டி</span>
+            <span class="lang-en">Navigation</span>
+          </h4>
+          <ul class="footer-links">
+            <li><a href="./index.html#home"><span class="lang-ta">முகப்பு</span><span class="lang-en">Home</span></a></li>
+            <li><a href="./index.html#features"><span class="lang-ta">சிறப்பம்சங்கள்</span><span class="lang-en">Features</span></a></li>
+            <li><a href="./index.html#typing-demo"><span class="lang-ta">தமிழ் தட்டச்சு</span><span class="lang-en">Tamil Typing</span></a></li>
+            <li><a href="./index.html#gallery"><span class="lang-ta">காட்சியகம்</span><span class="lang-en">Gallery</span></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">
+            <span class="lang-ta">சட்டம் &amp; பாதுகாப்பு</span>
+            <span class="lang-en">Legal &amp; Safety</span>
+          </h4>
+          <ul class="footer-links">
+            <li><a href="./child-safety-standards.html"><span class="lang-ta">குழந்தைகள் பாதுகாப்புத் தரநிலைகள்</span><span class="lang-en">Child Safety Standards</span></a></li>
+            <li><a href="./privacy-policy.html"><span class="lang-ta">தனியுரிமைக் கொள்கை</span><span class="lang-en">Privacy Policy</span></a></li>
+            <li><a href="./terms.html"><span class="lang-ta">விதிமுறைகள்</span><span class="lang-en">Terms of Service</span></a></li>
+            <li><a href="./delete-account.html"><span class="lang-ta">கணக்கு நீக்கம்</span><span class="lang-en">Delete Account</span></a></li>
+            <li><a href="mailto:pugazh24.official@gmail.com"><span class="lang-ta">பாதுகாப்புத் தொடர்பு</span><span class="lang-en">Child Safety Contact</span></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">
+            <span class="lang-ta">சங்க இலக்கிய வாக்கு</span>
+            <span class="lang-en">Classical Verse</span>
+          </h4>
+          <div class="footer-quote">
+            <span class="lang-ta">
+              "யாதும் ஊரே யாவரும் கேளிர்<br>
+              தீதும் நன்றும் பிறர்தர வாரா!"<br>
+              <span style="font-size: 0.8rem; color: var(--gold-dark); display: block; margin-top: 6px;">— புறநானூறு 192</span>
+            </span>
+            <span class="lang-en">
+              "To us all towns are one, all humans our kin;<br>
+              Good and evil do not come from others!"<br>
+              <span style="font-size: 0.8rem; color: var(--gold-dark); display: block; margin-top: 6px;">— Purananuru 192</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credits">
+          <span class="lang-ta">
+            வடிவமைப்பு &amp; உருவாக்கம்: <strong>புகழ் வெங்கட் (Pugazh Venkat)</strong> • &copy; 2026 Tamil Kavi.
+          </span>
+          <span class="lang-en">
+            Designed &amp; Developed by <strong>Pugazh Venkat</strong> • &copy; 2026 Tamil Kavi. All rights reserved.
+          </span>
+        </div>
+        <div>
+          <span style="color: var(--text-dim); font-size: 0.8rem;">Android / Flutter • Firebase • Child Safety Standards</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Interactive Script (Optional: policy content displays without JavaScript) -->
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -70,6 +70,6 @@ tamilkavi-website/
 ## 👨‍💻 Developer & Support
 
 - **Developer**: புகழ் வெங்கட்  (Pugazh Venkat)
-- **Official Contact**: [pugazh.developer@gmail.com](mailto:pugazh.developer@gmail.com)
+- **Official Contact**: [pugazh24.official@gmail.com](mailto:pugazh24.official@gmail.com)
 - **Package ID**: `com.kavithaigalvp.app`
 - **Version**: 1.0.0+1
